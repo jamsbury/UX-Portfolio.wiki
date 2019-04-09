@@ -25,6 +25,7 @@ This project exists so that I can, hopefully, get a job. The goal is to successf
 * Intuition 
 
 ### Projects
+* Movie Trailer 
 * EWU VCD Website
 * PUB Audit
 * Inland Northwest Nature Connection Site
