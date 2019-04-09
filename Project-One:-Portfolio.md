@@ -1,0 +1,1 @@
+Write a Case Study for your own portfolio. Validate its existence. 
